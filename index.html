@@ -587,7 +587,7 @@ footer .footer-name { font-family: 'Playfair Display', serif; font-size: 1.02rem
       <div class="research-item" onclick="this.classList.toggle('expanded')">
         <div class="r-label">Thesis / BSM Search</div>
         <h3>VLQ Pair Production via S<sup>0</sup> &rarr; &gamma;&gamma;</h3>
-        <p>Searching for pair-produced vector-like top quarks decaying through a new neutral scalar in the single-lepton final state at 13 TeV. The diphoton mass resonance is the primary discriminant.</p>
+        <p>Searching for pair-produced vector-like top quarks decaying through a new neutral scalar in the single-lepton final state at 13.6 TeV. The diphoton mass resonance is the primary discriminant.</p>
         <div class="r-detail"><p style="margin-top:14px;">This channel is unexplored by existing VLQ searches. I led the end-to-end pipeline from Monte Carlo signal production through BSM decay characterization to resonance-based discrimination, with planned ML-based signal extraction.</p></div>
         <span class="r-more">Read more</span>
       </div>
@@ -622,7 +622,7 @@ footer .footer-name { font-family: 'Playfair Display', serif; font-size: 1.02rem
           <div class="ptags"><span class="ptag ptag-quantum">Quantum</span><span class="ptag ptag-ml">ML</span><span class="ptag ptag-hep">HEP</span></div>
           <h4>Hybrid Quantum-Classical Contrastive Learning for Jet Classification</h4>
           <div class="metric-row"><span class="metric">0.858</span><span class="metric-label">AUC (6-qubit, 54 params)</span></div>
-          <p>Built a hybrid pipeline combining a PointVector encoder with a 6-qubit variational quantum circuit for quark/gluon jet classification on 100k Pythia8 jets. Implemented physics-motivated augmentations with SimCLR/NT-Xent contrastive pretraining. Within 0.4% of classical baseline using 15x fewer parameters.</p>
+          <p>Built a hybrid pipeline combining a PointVector encoder with a 6-qubit variational quantum circuit for quark/gluon jet classification on 100k Pythia8 jets. Implemented physics-motivated augmentations with SimCLR/NT-Xent contrastive pretraining. Within 0.004 AUC of the classical baseline (0.862), with 54 parameters in the quantum projection head instead of about 24,000.</p>
           <a href="https://github.com/aviiacharya/Contrastive_Learning" class="plink">View code &rarr;</a>
         </div>
       </div>
@@ -630,8 +630,8 @@ footer .footer-name { font-family: 'Playfair Display', serif; font-size: 1.02rem
         <div class="pcard-body">
           <div class="ptags"><span class="ptag ptag-ml">ML</span><span class="ptag ptag-hep">HEP</span></div>
           <h4>Photon/Electron Classification with and without Tracker</h4>
-          <div class="metric-row"><span class="metric">97%</span><span class="metric-label">CNN accuracy (with tracker)</span></div>
-          <p>Achieved 94.7% accuracy in photon and electron classification for the CMS detector's barrel region using deep neural networks on 370,962 test samples. Processed 1.8M+ data points. Engineered 14 features with dropout regularization and early stopping. 86% accuracy without tracker info.</p>
+          <div class="metric-row"><span class="metric">94.7%</span><span class="metric-label">validation accuracy (with tracker)</span></div>
+          <p>Achieved 94.7% accuracy in photon and electron classification for the CMS detector's barrel region using deep neural networks on 370,962 test samples. Processed 1.8M+ data points. Engineered 14 features with dropout regularization and early stopping. Without the tracker input, accuracy dropped to 77.6%.</p>
           <a href="https://github.com/aviiacharya/Electron-and-Photon-classification-using-NNs-with-and-without-detector-tracker-info" class="plink">View code &rarr;</a>
         </div>
       </div>
@@ -660,7 +660,7 @@ footer .footer-name { font-family: 'Playfair Display', serif; font-size: 1.02rem
           <div class="ptags"><span class="ptag ptag-ml">ML</span><span class="ptag ptag-hep">HEP</span></div>
           <h4>Higgs Boson Signal Classification</h4>
           <div class="metric-row"><span class="metric">87%</span><span class="metric-label">ROC AUC</span></div>
-          <p>Processed 11 million labeled samples from a 2.6 GB dataset. Wrote and tuned a boosted decision tree (400 estimators) and a 7-layer DNN achieving 80% validation accuracy. Trained over 50 epochs with ROC curves and confusion matrices across 3,500 validation samples.</p>
+          <p>Processed 11 million labeled samples from a 2.6 GB dataset. Trained a 7-layer DNN reaching 0.87 ROC AUC and about 78% accuracy. Trained over 50 epochs with ROC curves and confusion matrices across 3,500 validation samples.</p>
           <a href="https://github.com/aviiacharya/Higgs-Boson-Signal-Classification-using-Machine-Learning" class="plink">View code &rarr;</a>
         </div>
       </div>
@@ -702,8 +702,8 @@ footer .footer-name { font-family: 'Playfair Display', serif; font-size: 1.02rem
           <h4>Graduate Researcher</h4>
           <div class="tl-place">University of Alabama / CMS, CERN</div>
           <ul class="tl-details">
-            <li>Built a CNN classifier for Higgs image dataset with 97% accuracy with and without tracker (86%) information at CMS, CERN.</li>
-            <li>Trained E2E ResNet models with 90% accuracy for 2x-pseudoscalar particles from Higgs boson mass regression across 3 GPU cloud computers.</li>
+            <li>Trained a neural network on 1.85M detector records to separate photons from electrons: 94.7% validation accuracy, dropping to 77.6% without the tracker input.</li>
+            <li>Trained ResNet models for mass regression on calorimeter images.</li>
             <li>Designed columnar analysis framework for quantum entanglement in boosted t&#x0074;&#x0305; production, processing terabyte-scale Run 3 data with multi-category event selection and Data/MC validation at 26.67 fb<sup>&minus;1</sup>.</li>
             <li>Led rare-signal search pipeline: MC signal production, BSM decay characterization, resonance-based discrimination with planned ML classifiers.</li>
             <li>Building continuous moisture monitoring (M5Stack + Vaisala sensors) with live dashboard for HGCAL MMTT dew-point monitoring.</li>
@@ -793,7 +793,7 @@ footer .footer-name { font-family: 'Playfair Display', serif; font-size: 1.02rem
           <li>NanoAOD-tools</li>
           <li class="highlight">ParticleNet</li>
           <li>DNN / CNN / Transformer</li>
-          <li>Diffusion Models, ViT</li>
+          <li>Graph Neural Networks, Contrastive Learning</li>
           <li>Monte Carlo, Statistical Analysis</li>
         </ul>
       </div>
@@ -804,7 +804,7 @@ footer .footer-name { font-family: 'Playfair Display', serif; font-size: 1.02rem
           <li>D-Wave, Pennylane</li>
           <li>HTCondor, CRAB, Slurm</li>
           <li>HPC, LPC / LXplus, SWAN</li>
-          <li>Docker, Git, Linux</li>
+          <li>Git, Linux</li>
           <li>LaTeX, Beamer</li>
         </ul>
       </div>
@@ -822,7 +822,7 @@ footer .footer-name { font-family: 'Playfair Display', serif; font-size: 1.02rem
     <div class="dual-col fade-in">
       <div>
         <h3>Physics</h3>
-        <p>CMS author. Publications in collider phenomenology, ML for HEP, and quantum computing applications.</p>
+        <p>Co-author on 8 peer-reviewed CERN collaboration papers in heavy-ion physics. CMS authorship expected in 2027.</p>
         <a href="https://scholar.google.com/citations?user=JJmsBB4AAAAJ&hl=en" class="plink">Google Scholar &rarr;</a>
       </div>
       <div class="divider-line"></div>
